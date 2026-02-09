@@ -1,0 +1,22 @@
+## db.setting文件
+
+# JDBC驱动
+#driver = dm.jdbc.driver.DmDriver
+#url = jdbc:dm://172.16.10.33:5236?schema=SINGLE
+#user = SINGLE
+#pass = Dev@123456
+
+driver = oracle.jdbc.driver.OracleDriver
+url = jdbc:oracle:thin:@172.16.10.33:1521:orcl
+user = hope_lzsh
+pass = a
+
+## 可选配置
+# 是否在日志中显示执行的SQL
+showSql = true
+# 是否格式化显示的SQL
+formatSql = false
+# 是否显示SQL参数
+showParams = true
+# 打印SQL的日志等级，默认debug，可以是info、warn、error
+sqlLevel = debug
